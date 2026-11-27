@@ -1,0 +1,13 @@
+{
+  "name": "goodfortunelabs",
+  "owner": { "name": "goodfortunelabs" },
+  "description": "Skills and mods by goodfortunelabs",
+  "plugins": [
+    { "name": "goodfortune-skills", "source": "./plugins/goodfortune-skills", "description": "video-reverse, kali, credits, realistic-ai-prompting", "version": "0.1.0" },
+    { "name": "cache-warmer", "source": "./plugins/cache-warmer", "description": "Cache timer with Keep warm, Compact and Handoff buttons, as a band above the prompt and a side pane", "version": "0.1.0" },
+    { "name": "helper-desk", "source": "./plugins/helper-desk", "description": "To-do band above the prompt and a Helper Desk pane with a live card per subagent", "version": "0.1.1" },
+    { "name": "switchboard", "source": "./plugins/switchboard", "description": "/mods: switch each mod on or off mid-chat and hide mod bands", "version": "0.1.0" },
+    { "name": "model-band", "source": "./plugins/model-band", "description": "Colour-coded model and effort label above the prompt", "version": "0.1.0" },
+    { "name": "read-aloud", "source": "./plugins/read-aloud", "description": "Reads Claude's replies aloud (edge-tts, Windows voice offline); /speak on|off|stop, /hush", "version": "0.1.0" }
+  ]
+}

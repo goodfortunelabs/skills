@@ -1,0 +1,6 @@
+{
+  "name": "model-band",
+  "version": "0.1.0",
+  "description": "Colour-coded model and effort label above the prompt: green Opus 5.5 Medium, orange High, purple Fable 5.2, red anything else",
+  "types": "./types/index.d.ts"
+}

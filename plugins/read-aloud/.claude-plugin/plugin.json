@@ -1,0 +1,6 @@
+{
+  "name": "read-aloud",
+  "version": "0.1.0",
+  "description": "Reads Claude's replies aloud (edge-tts Andrew voice, Windows voice offline); /speak on|off|stop, /hush",
+  "types": "./types/index.d.ts"
+}

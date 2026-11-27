@@ -1,0 +1,1 @@
+{ "name": "switchboard", "version": "0.1.0", "description": "/mods opens a switchboard of every mod running in this chat: switch each one on or off mid-chat and hide the bands mods add above the prompt", "types": "./types/index.d.ts" }

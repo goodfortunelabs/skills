@@ -1,0 +1,1 @@
+{ "name": "cache-warmer", "version": "0.1.0", "description": "Cache timer with Keep warm, Compact and Handoff buttons, as a band above the prompt and a side pane", "types": "./types/index.d.ts" }

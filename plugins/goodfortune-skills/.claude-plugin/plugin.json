@@ -1,0 +1,6 @@
+{
+  "name": "goodfortune-skills",
+  "version": "0.1.0",
+  "description": "Skills: video-reverse (measure any video's edit), kali (drive Kali Linux from chat), credits (Higgsfield/ElevenLabs balance), realistic-ai-prompting (image/video prompts that don't look AI-made)",
+  "author": { "name": "goodfortunelabs" }
+}
